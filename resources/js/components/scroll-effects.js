@@ -31,8 +31,6 @@ const parallaxConfigs = [
 const revealTargets = Array.from(document.querySelectorAll(revealSelectors));
 const parallaxTargets = [];
 
-document.documentElement.classList.add('has-motion');
-
 const isInRevealRange = (element) => {
   const rect = element.getBoundingClientRect();
   const revealOffset = window.innerHeight * 0.08;
@@ -41,7 +39,7 @@ const isInRevealRange = (element) => {
 };
 
 const revealElement = (element, observer = null) => {
-  element.classList.add('is-visible');
+  element.classList.add('motion-reveal--visible');
   observer?.unobserve(element);
 };
 

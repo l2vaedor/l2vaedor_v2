@@ -1,5 +1,5 @@
 .hall-hero {
-  --hall-hero-image: url('/l2vaedor/public/assets/images/temp/hall-of-founders.png');
+  --hall-hero-image: url('/assets/images/temp/hall-of-founders.webp');
 
   position: relative;
   isolation: isolate;
@@ -454,7 +454,7 @@
   text-transform: uppercase;
 }
 
-.founder-controls button.is-active {
+.founder-controls__button--active {
   border-color: rgb(from var(--color-primary) r g b / 82%);
   background: linear-gradient(
     180deg,

@@ -1,16 +1,3 @@
-.footer {
-  padding: 2rem 0 1.125rem;
-  border-top: 1px solid rgb(from var(--color-accent) r g b / 34%);
-  background:
-    linear-gradient(180deg, rgb(from var(--bg-primary) r g b / 36%), var(--bg-secondary) 78%),
-    url('/l2vaedor/public/assets/images/temp/bg-cta-footer-vaedor.png') center bottom / cover no-repeat;
-  color: var(--text-muted);
-}
-
-.footer p {
-  margin: 0;
-}
-
 .footer__columns {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -34,19 +21,6 @@
   list-style: none;
 }
 
-.footer a {
-  color: var(--text-secondary);
-  text-decoration: none;
-  transition:
-    color 180ms ease,
-    border-color 180ms ease,
-    background 180ms ease;
-}
-
-.footer a:hover,
-.footer a:focus-visible {
-  color: color-mix(in srgb, var(--color-accent) 78%, white);
-}
 
 .footer__primary-link {
   width: fit-content;
@@ -165,10 +139,6 @@
 }
 
 @media (max-width: 48rem) {
-  .footer {
-    padding-top: 1.5rem;
-  }
-
   .footer__columns {
     grid-template-columns: 1fr;
     gap: 1.25rem;

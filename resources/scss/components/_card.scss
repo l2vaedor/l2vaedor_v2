@@ -88,12 +88,12 @@
 
 .card--fantasy::before {
   top: var(--card-fantasy-frame-offset);
-  background-image: url('/l2vaedor/public/assets/images/ui/card-top-decoration.png');
+  background-image: url('/assets/images/ui/card-top-decoration.png');
 }
 
 .card--fantasy::after {
   bottom: var(--card-fantasy-frame-offset);
-  background-image: url('/l2vaedor/public/assets/images/ui/card-bottom-decoration.png');
+  background-image: url('/assets/images/ui/card-bottom-decoration.png');
 }
 
 .card--fantasy > * {

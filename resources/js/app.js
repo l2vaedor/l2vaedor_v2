@@ -80,7 +80,7 @@ if (founderGrid) {
       activeCategory = button.dataset.founderFilter || 'all';
 
       filterButtons.forEach((item) => {
-        item.classList.toggle('is-active', item === button);
+        item.classList.toggle('founder-controls__button--active', item === button);
       });
 
       applyFounderFilters();

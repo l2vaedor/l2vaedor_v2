@@ -19,7 +19,7 @@
       rgb(from var(--bg-primary) r g b / 94%) 78%,
       var(--bg-primary)
     ),
-    url('/l2vaedor/public/assets/images/temp/background-5.png') center top / 100% auto no-repeat;
+    url('/assets/images/temp/background-5.webp') center top / 100% auto no-repeat;
 }
 
 .section--account {
@@ -174,7 +174,7 @@
       rgb(from var(--bg-primary) r g b / 42%),
       rgb(from var(--bg-primary) r g b / 95%)
     ),
-    url('../images/temp/hero-image.png') center / cover no-repeat;
+    url('/assets/images/temp/hero-image.webp') center / cover no-repeat;
 }
 
 .account-sidebar__callout strong {
@@ -241,7 +241,7 @@
 .account-nav__link:focus-visible,
 .account-nav__logout:hover,
 .account-nav__logout:focus-visible,
-.account-nav__link.is-active {
+.account-nav__link--active {
   color: var(--color-primary);
   background: var(--bg-secondary);
 }
@@ -311,7 +311,7 @@
 
 .account-filter a:hover,
 .account-filter a:focus-visible,
-.account-filter a.is-active {
+.account-filter__link--active {
   border-color: rgb(from var(--color-accent) r g b / 48%);
   background: rgb(from var(--color-accent) r g b / 10%);
   color: color-mix(in srgb, var(--color-accent) 72%, white);
@@ -339,7 +339,7 @@
       rgb(from var(--bg-primary) r g b / 72%) 45%,
       rgb(from var(--bg-primary) r g b / 18%) 100%
     ),
-    url('../images/temp/hero-image.png') right center / cover no-repeat;
+    url('/assets/images/temp/hero-image.webp') right center / cover no-repeat;
   box-shadow: inset 0 0 0 1px rgb(from var(--color-white) r g b / 4%);
 }
 

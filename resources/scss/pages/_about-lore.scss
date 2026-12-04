@@ -93,7 +93,7 @@
   width: min(24rem, 100%);
   height: 1.5rem;
   margin: 1.5rem auto 1.7rem;
-  background: url('../images/icons/ui/separator.png') center/contain;
+  background: url('/assets/images/icons/ui/separator.png') center/contain;
   background-repeat: no-repeat;
   opacity: 0.9;
 }
@@ -266,7 +266,7 @@
 }
 
 .legacy-section--difference {
-  --legacy-difference-image: url('../images/temp/background-5.png');
+  --legacy-difference-image: url('/assets/images/temp/background-5.webp');
 
   border-top: 1px solid rgb(from var(--color-white) r g b / 8%);
   border-bottom: 1px solid rgb(from var(--color-white) r g b / 8%);
@@ -280,7 +280,7 @@
 }
 
 .theme-light .legacy-section--difference {
-  --legacy-difference-image: url('../images/temp/background-5-light.png');
+  --legacy-difference-image: url('/assets/images/temp/background-5-light.webp');
 }
 
 .legacy-difference {
@@ -319,7 +319,7 @@
 }
 
 .legacy-scene {
-  --legacy-scene-image: url('../images/temp/background-2.png');
+  --legacy-scene-image: url('/assets/images/temp/background-2.webp');
 
   min-height: 17rem;
   border: 1px solid rgb(from var(--color-accent) r g b / 20%);
@@ -335,7 +335,7 @@
 }
 
 .theme-light .legacy-scene {
-  --legacy-scene-image: url('../images/temp/background-2-light.png');
+  --legacy-scene-image: url('/assets/images/temp/background-2-light.webp');
 }
 
 .legacy-stats {

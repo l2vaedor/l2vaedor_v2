@@ -1,19 +1,4 @@
 /* ----------------------------------------
-   Features
----------------------------------------- */
-
-.features {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-
-  margin: 0;
-  padding: 0;
-
-  list-style: none;
-}
-
-/* ----------------------------------------
    Feature
 ---------------------------------------- */
 
@@ -95,7 +80,7 @@
 ---------------------------------------- */
 
 @media (max-width: 1400px) {
-  .features .feature {
+  .feature {
     width: 33%;
   }
 
@@ -105,7 +90,7 @@
 }
 
 @media (max-width: 992px) {
-  .features .feature {
+  .feature {
     width: 50%;
   }
 
@@ -117,7 +102,7 @@
 }
 
 @media (max-width: 640px) {
-  .features .feature {
+  .feature {
     width: 100%;
   }
 }

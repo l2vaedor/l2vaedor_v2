@@ -87,15 +87,15 @@
       visibility 0.3s ease;
   }
 
-  .nav.is-open {
+  .nav--open {
     opacity: 1;
     visibility: visible;
     pointer-events: auto;
     transform: translateX(0);
   }
 
-  .nav:not(.is-open) .dropdown,
-  .nav:not(.is-open) .mega-menu {
+  .nav:not(.nav--open) .dropdown,
+  .nav:not(.nav--open) .mega-menu {
     opacity: 0;
     visibility: hidden;
     pointer-events: none;

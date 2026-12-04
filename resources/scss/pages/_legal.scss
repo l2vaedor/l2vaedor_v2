@@ -61,7 +61,7 @@
 }
 
 .legal-page__nav a:hover,
-.legal-page__nav a.is-active {
+.legal-page__link--active {
   border-color: rgb(from var(--color-accent) r g b / 36%);
   background: rgb(from var(--color-accent) r g b / 10%);
   color: var(--color-text-primary);

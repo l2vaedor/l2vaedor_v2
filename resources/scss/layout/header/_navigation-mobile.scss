@@ -19,7 +19,7 @@
     transform var(--transition-normal),
     visibility var(--transition-normal);
 
-  &.is-open {
+  &--open {
     opacity: 1;
     visibility: visible;
     pointer-events: auto;
@@ -114,7 +114,7 @@
     color: var(--color-accent);
   }
 
-  &.is-active {
+  &--active {
     color: var(--color-accent);
   }
 
@@ -131,7 +131,7 @@
   margin: 0;
 }
 
-.mobile-nav__item.is-open > .mobile-nav__submenu {
+.mobile-nav__item--open > .mobile-nav__submenu {
   display: flex;
   flex-direction: column;
   gap: 0.25rem;
@@ -149,7 +149,7 @@
     color: var(--color-accent);
   }
 
-  &.is-active {
+  &--active {
     color: var(--color-accent);
   }
 }
@@ -234,7 +234,7 @@
   }
 }
 
-body.nav-open {
+.layout--nav-open {
   overflow: hidden;
 }
 
