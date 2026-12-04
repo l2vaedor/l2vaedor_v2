@@ -16,8 +16,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const submenuButtons = mobileNav.querySelectorAll(".mobile-nav__link[type='button']");
 
   const openMenu = () => {
-    mobileNav.classList.add('is-open');
-    document.body.classList.add('nav-open');
+    mobileNav.classList.add('nav--open', 'mobile-nav--open');
+    document.body.classList.add('layout--nav-open');
 
     openButtons.forEach((button) => {
       button.setAttribute('aria-expanded', 'true');
@@ -25,8 +25,8 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   const closeMenu = () => {
-    mobileNav.classList.remove('is-open');
-    document.body.classList.remove('nav-open');
+    mobileNav.classList.remove('nav--open', 'mobile-nav--open');
+    document.body.classList.remove('layout--nav-open');
 
     openButtons.forEach((button) => {
       button.setAttribute('aria-expanded', 'false');
@@ -69,8 +69,8 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      item.classList.toggle('is-open');
-      button.setAttribute('aria-expanded', item.classList.contains('is-open') ? 'true' : 'false');
+      item.classList.toggle('mobile-nav__item--open');
+      button.setAttribute('aria-expanded', item.classList.contains('mobile-nav__item--open') ? 'true' : 'false');
     });
   });
 });

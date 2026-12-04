@@ -212,12 +212,12 @@
 
 .ranking-tabs button:hover,
 .ranking-tabs button:focus-visible,
-.ranking-tabs button.is-active {
+.ranking-tabs__button--active {
   border-color: rgb(from var(--color-accent) r g b / 40%);
   color: var(--color-accent);
 }
 
-.ranking-tabs button.is-active {
+.ranking-tabs__button--active {
   background: rgb(from var(--color-primary) r g b / 14%);
 }
 
@@ -231,7 +231,7 @@
   scroll-margin-top: 7rem;
 }
 
-.ranking-panel.is-active {
+.ranking-panel--active {
   display: block;
 }
 

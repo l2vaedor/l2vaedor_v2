@@ -1,7 +1,7 @@
 @use '../../abstracts' as *;
 
 .section--media {
-  --section-media-image: url('/l2vaedor/public/assets/images/temp/background-5.png');
+  --section-media-image: url('/assets/images/temp/background-5.webp');
 
   isolation: isolate;
   padding-top: clamp(7rem, 11vw, 12rem);
@@ -83,7 +83,7 @@
 }
 
 .theme-light .section--media {
-  --section-media-image: url('/l2vaedor/public/assets/images/temp/background-5-light.png');
+  --section-media-image: url('/assets/images/temp/background-5-light.webp');
 }
 
 @media (max-width: 992px) {

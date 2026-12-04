@@ -1,0 +1,18 @@
+// Shared tokens used by layout/, components/ and pages/.
+:root {
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.3s ease;
+
+  --z-overlay: 1000;
+  --header-height: 5rem;
+  --container-padding: 1.5rem;
+  --radius-sm: 0.25rem;
+
+  --color-surface: var(--bg-surface);
+  --font-display: var(--font-heading);
+  --spacing-xxl: var(--spacing-2xl);
+
+  --success-light: color-mix(in srgb, var(--success) 70%, white);
+  --warning-light: color-mix(in srgb, var(--warning) 70%, white);
+  --danger-light: color-mix(in srgb, var(--danger) 70%, white);
+}

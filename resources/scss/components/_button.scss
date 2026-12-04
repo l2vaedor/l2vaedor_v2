@@ -8,10 +8,10 @@
 .btn-fantasy {
   --btn-height: 2.8rem;
   --btn-padding-x: 1.45rem;
-  --btn-bg: url('/l2vaedor/public/assets/images/ui/button-bg.png') center / 100% 100% no-repeat;
+  --btn-bg: url('/assets/images/ui/button-bg.png') center / 100% 100% no-repeat;
   --btn-border: color-mix(in srgb, var(--color-accent) 78%, white);
   --btn-color: var(--color-white);
-  --btn-hover-bg: url('/l2vaedor/public/assets/images/ui/button-bg.png') center / 100% 100%
+  --btn-hover-bg: url('/assets/images/ui/button-bg.png') center / 100% 100%
     no-repeat;
   --btn-hover-border: color-mix(in srgb, var(--color-accent) 88%, white);
   --btn-shadow: 0 0.65rem 1.25rem rgb(from var(--color-black) r g b / 24%);
@@ -78,9 +78,9 @@
 }
 
 .btn:disabled,
-.btn.is-disabled,
+.btn--disabled,
 .btn-fantasy:disabled,
-.btn-fantasy.is-disabled {
+.btn-fantasy--disabled {
   opacity: 0.48;
   cursor: default;
   pointer-events: none;
@@ -122,10 +122,10 @@
   --btn-padding-x: 2.15rem;
   --btn-side-width: 2rem;
   --btn-side-offset: -1.5rem;
-  --btn-bg: url('/l2vaedor/public/assets/images/ui/button-bg.png') center / 100% 100% no-repeat;
+  --btn-bg: url('/assets/images/ui/button-bg.png') center / 100% 100% no-repeat;
   --btn-border: transparent;
   --btn-color: color-mix(in srgb, var(--color-accent) 82%, white);
-  --btn-hover-bg: url('/l2vaedor/public/assets/images/ui/button-bg.png') center / 100% 100%
+  --btn-hover-bg: url('/assets/images/ui/button-bg.png') center / 100% 100%
     no-repeat;
   --btn-hover-border: transparent;
   --btn-shadow: 0 0.85rem 1.4rem rgb(from var(--color-black) r g b / 32%);
@@ -161,13 +161,13 @@
 .btn--fantasy::before,
 .btn-fantasy::before {
   left: calc(var(--btn-side-width) / -2);
-  background-image: url('/l2vaedor/public/assets/images/ui/button-before.png');
+  background-image: url('/assets/images/ui/button-before.png');
 }
 
 .btn--fantasy::after,
 .btn-fantasy::after {
   right: calc(var(--btn-side-width) / -2);
-  background-image: url('/l2vaedor/public/assets/images/ui/button-after.png');
+  background-image: url('/assets/images/ui/button-after.png');
 }
 
 .btn--fantasy:hover,
