@@ -1,9 +1,27 @@
+// 8px spacing grid (Vaedor UI kit, 04. Spacing system).
+// --space-N = N x 8px.
 :root {
-  --spacing-xs: 0.25rem;
-  --spacing-sm: 0.5rem;
-  --spacing-md: 1rem;
-  --spacing-lg: 1.5rem;
-  --spacing-xl: 2rem;
-  --spacing-2xl: 3rem;
-  --spacing-3xl: 5rem;
+  --space-unit: 0.5rem; // 8px
+
+  --space-1: 0.5rem; // 8
+  --space-2: 1rem; // 16
+  --space-3: 1.5rem; // 24
+  --space-4: 2rem; // 32
+  --space-5: 2.5rem; // 40
+  --space-6: 3rem; // 48
+  --space-7: 3.5rem; // 56
+  --space-8: 4rem; // 64
+  --space-9: 4.5rem; // 72
+  --space-10: 5rem; // 80
+  --space-12: 6rem; // 96
+  --space-16: 8rem; // 128
+
+  // Named aliases (kept for existing code)
+  --spacing-xs: 0.25rem; // half step, for hairline gaps only
+  --spacing-sm: var(--space-1);
+  --spacing-md: var(--space-2);
+  --spacing-lg: var(--space-3);
+  --spacing-xl: var(--space-4);
+  --spacing-2xl: var(--space-6);
+  --spacing-3xl: var(--space-10);
 }

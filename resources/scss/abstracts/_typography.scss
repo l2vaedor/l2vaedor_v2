@@ -1,33 +1,44 @@
+// Typography tokens, matched to the Vaedor UI kit (02. Typography).
+// Headings: Trajan Pro in the kit. Cinzel is the free (OFL) stand-in.
+// Body: Nunito Sans.
 :root {
-  --font-heading: 'Cinzel', serif;
-  --font-body: 'Nunito', sans-serif;
+  --font-heading: 'Cinzel', 'Trajan Pro', serif;
+  --font-body: 'Nunito Sans', sans-serif;
 
-  --font-size-xs: 0.8rem;
-  --font-size-sm: 1rem;
-  --font-size-md: 1.4rem;
-  --font-size-lg: 1.8rem;
-  --font-size-xl: 2.2rem;
+  // Kit body sizes: Body Large 16/26, Body 14/22, Small 12/18
+  --font-size-xs: 0.75rem; // 12px, kit "Small"
+  --font-size-body: 0.875rem; // 14px, kit "Body"
+  --font-size-sm: 1rem; // 16px, kit "Body Large"
+  --font-size-md: 1.5rem; // 24px
+  --font-size-lg: 2rem; // 32px
+  --font-size-xl: 3rem; // 48px
 
+  --line-height-xs: 1.5; // 18 / 12
+  --line-height-sm: 1.5715; // 22 / 14
+  --line-height-body: 1.625; // 26 / 16
+
+  // Kit headings: H1 48/64 +2px, H2 32/44 +1px, H3 24/32 +1px
   --heading-size-hero: clamp(3rem, 6vw, 5.25rem);
-  --heading-size-h1: clamp(2.4rem, 4.5vw, 4rem);
-  --heading-size-h2: clamp(1.9rem, 3vw, 2.75rem);
-  --heading-size-h3: clamp(1.35rem, 2vw, 1.9rem);
-  --heading-letter-spacing: 0.02em;
+  --heading-size-h1: clamp(2.25rem, 4vw, 3rem);
+  --heading-size-h2: clamp(1.75rem, 3vw, 2rem);
+  --heading-size-h3: clamp(1.25rem, 2vw, 1.5rem);
+
+  --heading-line-height-h1: 1.3334; // 64 / 48
+  --heading-line-height-h2: 1.375; // 44 / 32
+  --heading-line-height-h3: 1.3334; // 32 / 24
+
+  --heading-letter-spacing-h1: 2px;
+  --heading-letter-spacing: 1px; // H2, H3 and other headings
 
   --font-weight-regular: 400;
   --font-weight-semibold: 600;
   --font-weight-bold: 700;
 
-  --line-height-body: 1.6;
-  --line-height-heading: 1.2;
+  --line-height-heading: 1.3334;
 }
 
 @media (max-width: 48rem) {
   :root {
     --heading-size-hero: clamp(2.15rem, 10vw, 3.1rem);
-    --heading-size-h1: clamp(2rem, 8vw, 2.65rem);
-    --heading-size-h2: clamp(1.55rem, 6vw, 2rem);
-    --heading-size-h3: clamp(1.2rem, 4.5vw, 1.45rem);
-    --heading-letter-spacing: 0.01em;
   }
 }

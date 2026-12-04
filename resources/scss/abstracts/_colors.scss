@@ -1,22 +1,41 @@
 :root {
   color-scheme: dark;
 
+  /* Kit palette (01. Colors) */
+  --color-ink: #0b0d12;
+  --color-night: #12161e;
+  --color-slate: #1a2028;
+  --color-blue-900: #234e98;
+  --color-blue-600: #3e73d8;
+  --color-blue-300: #6da6ff;
+  --color-gold-500: #c7a35a;
+  --color-gold-300: #d8b86d;
+  --color-bronze: #bf6a2f;
+
+  --color-neutral-100: #ced4dd;
+  --color-neutral-300: #aab5c3;
+  --color-neutral-500: #7d8795;
+  --color-neutral-700: #4b5563;
+
   /* Brand */
-  --color-primary: #6ca8ff;
-  --color-gold: #b98f4e;
-  --color-accent: #b8c1cc;
+  --color-primary: var(--color-blue-300);
+  --color-primary-strong: var(--color-blue-600);
+  --color-primary-deep: var(--color-blue-900);
+  --color-gold: var(--color-gold-500);
+  --color-gold-light: var(--color-gold-300);
+  --color-accent: var(--color-neutral-300);
   --color-purple: #906dbd;
 
   /* Surfaces */
-  --bg-primary: #080d12;
-  --bg-secondary: #12161e;
-  --bg-surface: #1a2028;
+  --bg-primary: var(--color-ink);
+  --bg-secondary: var(--color-night);
+  --bg-surface: var(--color-slate);
   --bg-surface-light: #2a3342;
 
   /* Text */
   --text-primary: #ece4d0;
-  --text-secondary: #c5c9d1;
-  --text-muted: #708799;
+  --text-secondary: var(--color-neutral-100);
+  --text-muted: var(--color-neutral-500);
   --color-text: var(--text-primary);
   --color-text-primary: var(--text-primary);
   --color-text-secondary: var(--text-secondary);
@@ -27,9 +46,10 @@
   --color-black: #000000;
 
   /* States and game colors */
-  --success: #30b66a;
-  --warning: #d8a23d;
+  --success: #3dbe6a;
+  --warning: #dba23d;
   --danger: #9f2f3a;
+  --info: var(--color-blue-600);
   --rarity-common: #6f7685;
   --rarity-epic: #9d4dff;
   --rarity-legendary: #f5b942;
@@ -38,16 +58,17 @@
   --vital-mp: #78aaff;
 
   /* Effects */
-  --border-primary: rgb(from var(--color-accent) r g b / 40%);
+  --border-primary: rgb(from var(--color-gold) r g b / 40%);
   --color-border: var(--color-primary);
   --border-secondary: rgb(from var(--color-white) r g b / 8%);
   --shadow-sm: 0 4px 12px rgb(from var(--color-black) r g b / 30%);
   --shadow-md: 0 12px 32px rgb(from var(--color-black) r g b / 45%);
   --shadow-lg: 0 24px 64px rgb(from var(--color-black) r g b / 60%);
   --glow-blue: 0 0 18px rgb(from var(--color-primary) r g b / 55%);
-  --glow-gold: 0 0 18px rgb(from var(--color-accent) r g b / 45%);
+  --glow-gold: 0 0 18px rgb(from var(--color-gold) r g b / 45%);
   --glow-green: 0 0 18px rgb(from var(--success) r g b / 35%);
   --glow-red: 0 0 18px rgb(from var(--danger) r g b / 40%);
+  --glow-info: 0 0 18px rgb(from var(--info) r g b / 40%);
 
   /* Gradients */
   --gradient-primary: linear-gradient(
@@ -57,14 +78,20 @@
   );
   --gradient-gold: linear-gradient(
     180deg,
-    color-mix(in srgb, var(--color-accent) 72%, white) 0%,
-    color-mix(in srgb, var(--color-accent) 68%, black) 100%
+    var(--color-gold-light) 0%,
+    var(--color-gold) 55%,
+    var(--color-bronze) 100%
   );
   --gradient-gold-transparent: linear-gradient(
     90deg,
-    rgb(from var(--color-accent) r g b / 0%) 0%,
-    color-mix(in srgb, var(--color-accent) 68%, black) 50%,
-    rgb(from var(--color-accent) r g b / 0%) 100%
+    rgb(from var(--color-gold) r g b / 0%) 0%,
+    var(--color-gold) 50%,
+    rgb(from var(--color-gold) r g b / 0%) 100%
+  );
+  --gradient-blue: linear-gradient(
+    180deg,
+    var(--color-blue-600) 0%,
+    var(--color-blue-900) 100%
   );
   --gradient-danger: linear-gradient(
     180deg,
